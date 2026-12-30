@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.demo.trucking.service.NotificationServiceTest" tests="2" skipped="0" failures="0" errors="0" timestamp="2026-12-30T16:52:50.395Z" hostname="Aadityas-Air.bbrouter" time="0.241">
+  <properties/>
+  <testcase name="smtpFailureSummaryIsSanitizedAndEmailBodyContainsOnlyShipmentFields()" classname="com.demo.trucking.service.NotificationServiceTest" time="0.239"/>
+  <testcase name="optedOutCustomerDoesNotReceiveQueuedEmail()" classname="com.demo.trucking.service.NotificationServiceTest" time="0.001"/>
+  <system-out><![CDATA[2026-12-30T22:22:50.630+05:30  WARN 97583 --- [trucking-platform-mvp] [    Test worker] c.d.t.service.NotificationService        : SMTP delivery failed for notification OUT-TEST (attempt 1)
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

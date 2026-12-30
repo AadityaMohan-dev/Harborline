@@ -1,0 +1,2 @@
+ALTER TABLE assignments
+    ADD COLUMN override_reason VARCHAR;

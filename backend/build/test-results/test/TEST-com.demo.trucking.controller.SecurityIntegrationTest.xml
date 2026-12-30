@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.demo.trucking.controller.SecurityIntegrationTest" tests="6" skipped="0" failures="0" errors="0" timestamp="2026-12-30T16:52:47.676Z" hostname="Aadityas-Air.bbrouter" time="2.718">
+  <properties/>
+  <testcase name="transporterOperatorOnlySeesOwnFleetAndAssignedJobs()" classname="com.demo.trucking.controller.SecurityIntegrationTest" time="0.601"/>
+  <testcase name="disablingAnAccountRevokesItsExistingSessionOnTheNextRequest()" classname="com.demo.trucking.controller.SecurityIntegrationTest" time="0.603"/>
+  <testcase name="adminUserCreationRequiresCsrfAndNeverReturnsPasswordHash()" classname="com.demo.trucking.controller.SecurityIntegrationTest" time="0.625"/>
+  <testcase name="localLoginCreatesSessionAndLogoutInvalidatesIt()" classname="com.demo.trucking.controller.SecurityIntegrationTest" time="0.302"/>
+  <testcase name="customerOnlyGetsStatusAndEtaForItsOwnShipments()" classname="com.demo.trucking.controller.SecurityIntegrationTest" time="0.578"/>
+  <testcase name="protectedApiRequiresAuthenticationAndCsrfEndpointIsPublic()" classname="com.demo.trucking.controller.SecurityIntegrationTest" time="0.003"/>
+  <system-out><![CDATA[2026-12-30T22:22:47.678+05:30  INFO 97583 --- [trucking-platform-mvp] [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.demo.trucking.controller.SecurityIntegrationTest]: SecurityIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-30T22:22:47.680+05:30  INFO 97583 --- [trucking-platform-mvp] [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.demo.trucking.TruckingApplication for test class com.demo.trucking.controller.SecurityIntegrationTest
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

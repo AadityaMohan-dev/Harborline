@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.demo.trucking.controller.MilestoneNotificationIntegrationTest" tests="4" skipped="0" failures="0" errors="0" timestamp="2026-12-30T16:52:42.065Z" hostname="Aadityas-Air.bbrouter" time="2.999">
+  <properties/>
+  <testcase name="transporterOperatorCanOnlyUpdateAssignedContainersAndCannotRelease()" classname="com.demo.trucking.controller.MilestoneNotificationIntegrationTest" time="0.602"/>
+  <testcase name="delayRequiresNoteAndFutureEtaAndKeepsTransitStatus()" classname="com.demo.trucking.controller.MilestoneNotificationIntegrationTest" time="0.306"/>
+  <testcase name="preferencesAreCustomerScopedAndOptInCreatesPendingOutboxWithoutRecipientLeak()" classname="com.demo.trucking.controller.MilestoneNotificationIntegrationTest" time="1.187"/>
+  <testcase name="milestonesValidateTransitionsAndPersistEtaAndActorMetadata()" classname="com.demo.trucking.controller.MilestoneNotificationIntegrationTest" time="0.9"/>
+  <system-out><![CDATA[2026-12-30T22:22:42.067+05:30  INFO 97583 --- [trucking-platform-mvp] [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.demo.trucking.controller.MilestoneNotificationIntegrationTest]: MilestoneNotificationIntegrationTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-30T22:22:42.068+05:30  INFO 97583 --- [trucking-platform-mvp] [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.demo.trucking.TruckingApplication for test class com.demo.trucking.controller.MilestoneNotificationIntegrationTest
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

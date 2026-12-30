@@ -1,0 +1,13 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run trucking backend (Java 21)",
+			"type": "shell",
+			"command": "cd backend && export JAVA_HOME=/opt/homebrew/opt/openjdk@21/libexec/openjdk.jdk/Contents/Home && export PATH=\"$JAVA_HOME/bin:$PATH\" && export DATABASE_URL=jdbc:postgresql://127.0.0.1:5432/trucking && export DATABASE_USERNAME=computer && export DATABASE_PASSWORD='' && export BOOTSTRAP_ADMIN_EMAIL=demo-admin@harborline.local && export BOOTSTRAP_ADMIN_PASSWORD='Harborline-Demo-27!' && gradle bootRun --args='--server.address=127.0.0.1'",
+			"isBackground": true,
+			"problemMatcher": [],
+			"group": "build"
+		}
+	]
+}

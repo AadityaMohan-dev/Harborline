@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="com.demo.trucking.controller.MockIntegrationControllerTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-12-30T16:52:45.064Z" hostname="Aadityas-Air.bbrouter" time="0.914">
+  <properties/>
+  <testcase name="acceptsIdempotentAndOutOfOrderExternalEvents()" classname="com.demo.trucking.controller.MockIntegrationControllerTest" time="0.909"/>
+  <system-out><![CDATA[2026-12-30T22:22:45.066+05:30  INFO 97583 --- [trucking-platform-mvp] [    Test worker] t.c.s.AnnotationConfigContextLoaderUtils : Could not detect default configuration classes for test class [com.demo.trucking.controller.MockIntegrationControllerTest]: MockIntegrationControllerTest does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+2026-12-30T22:22:45.067+05:30  INFO 97583 --- [trucking-platform-mvp] [    Test worker] .b.t.c.SpringBootTestContextBootstrapper : Found @SpringBootConfiguration com.demo.trucking.TruckingApplication for test class com.demo.trucking.controller.MockIntegrationControllerTest
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
